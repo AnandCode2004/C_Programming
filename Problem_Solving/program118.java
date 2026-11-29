@@ -1,3 +1,4 @@
+// problems on digit
 class program118
 {
     public static void main(String [] A)
